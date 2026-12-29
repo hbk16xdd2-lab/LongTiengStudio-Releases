@@ -1,0 +1,15 @@
+# Lồng Tiếng Studio
+
+**Dịch, lồng tiếng, phụ đề, cắt nối và đăng video, làm trọn trên máy tính Windows.**
+
+👉 [Tải bản mới nhất](https://github.com/hbk16xdd2-lab/LongTiengStudio-Releases/releases/latest)
+
+- Tự tách lời, dịch sang tiếng Việt, lồng tiếng, chèn phụ đề và xuất video
+- Làm hàng loạt, lấy video từ máy, từ link hoặc từ một kênh
+- Giọng đọc tiếng Việt miễn phí chạy ngay trên máy
+- Tách giọng gốc khỏi nhạc nền, thêm logo, watermark, đổi khung hình
+- Dùng thử đủ chức năng trong 48 giờ, tự động cập nhật khi có bản mới
+
+Chỉ dùng với video của bạn hoặc video bạn được phép sử dụng.
+
+💬 Zalo hỗ trợ: [0392633309](https://zalo.me/0392633309)
