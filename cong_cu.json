@@ -1,0 +1,46 @@
+[
+  {
+    "ten": "SyncCut",
+    "gioi_thieu": "Có giọng đọc, phụ đề SRT và thư mục ảnh hoặc video là dựng sẵn dự án CapCut, tự khớp hình với từng câu thoại. Kích hoạt vĩnh viễn được tặng kèm AutoFlow.",
+    "hinh": "cut",
+    "nut": "Tải về",
+    "link": "https://github.com/hbk16xdd2-lab/SyncCut-Releases/releases/latest",
+    "video": "https://youtu.be/CXjIkRJ_WxU",
+    "cach_dung": [
+      "Mở SyncCut, chọn file giọng đọc, file phụ đề SRT và thư mục ảnh hoặc video. Tên mỗi ảnh bắt đầu bằng số phân cảnh, ví dụ 001.",
+      "Dán nội dung phân cảnh, mỗi dòng một cảnh theo dạng 001: nội dung, rồi đặt tên dự án.",
+      "Chọn thêm chuyển cảnh, nhạc nền và âm lượng nếu cần.",
+      "Bấm Tạo dự án CapCut. Xong thì mở CapCut xem lại rồi xuất video."
+    ]
+  },
+  {
+    "ten": "AutoFlow",
+    "gioi_thieu": "Tặng kèm khi kích hoạt SyncCut vĩnh viễn. Tạo ảnh hàng loạt trên Google Flow: tự dán câu lệnh, chờ ảnh, tải về và giải nén theo từng cảnh.",
+    "hinh": "picture",
+    "nut": "Tải về",
+    "can": "synccut",
+    "link": "https://github.com/hbk16xdd2-lab/AutoFlow-Releases/releases/latest",
+    "cach_dung": [
+      "Tải về, giải nén rồi mở AutoFlow. Máy đã kích hoạt SyncCut vĩnh viễn thì dùng được ngay, không cần nhập khoá.",
+      "Để các file câu lệnh .txt vào một thư mục, tên file bắt đầu bằng PROMPT. Trong file, mỗi cảnh mở đầu bằng một dòng như PROMPT 001.",
+      "Trong AutoFlow, chọn thư mục đó và nơi lưu ảnh. Để trống nơi lưu thì ảnh nằm trong thư mục ANH.",
+      "Bấm Bắt đầu. Lần đầu thì đăng nhập Google trong cửa sổ Chrome của tool, để Flow ở tiếng Việt, rồi bấm Tiếp tục.",
+      "Đợi tool tự dán câu lệnh, chờ ảnh, tải về và giải nén.",
+      "Thiếu hay hỏng cảnh nào thì chọn Làm lại cảnh rồi gõ số cảnh, ví dụ 012, 040-045."
+    ]
+  },
+  {
+    "ten": "Soạn slide nhanh",
+    "gioi_thieu": "Dán nội dung vào là có bộ slide kèm hình minh hoạ, sửa được, tải về PowerPoint hoặc PDF.",
+    "hinh": "slide",
+    "nut": "Dùng thử",
+    "link": "https://soan-slide-nhanh.netlify.app",
+    "cach_dung": [
+      "Bấm Dùng thử, mở bằng Chrome hoặc Edge trên máy tính rồi đăng nhập Google.",
+      "Dán nội dung bài vào. Dòng đầu là tên bài, cách một dòng trống là sang trang mới.",
+      "Xem lại dàn ý, chọn mẫu rồi bấm nút tạo slide.",
+      "Bấm đúp vào chữ để sửa, bấm đúp vào hình để cắt.",
+      "Bấm Tải về để lấy file PowerPoint hoặc PDF, hoặc bấm Trình chiếu."
+    ]
+  }
+]
