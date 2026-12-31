@@ -12,4 +12,8 @@
 
 Chỉ dùng với video của bạn hoặc video bạn được phép sử dụng.
 
+🎬 [Xem video hướng dẫn](https://youtu.be/R8kUZZFI3_U)
+
 💬 Zalo hỗ trợ: [0392633309](https://zalo.me/0392633309)
+
+👥 [Vào nhóm Zalo](https://zalo.me/g/ctqlhvwlwerzzlpo3p9x)
