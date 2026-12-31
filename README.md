@@ -8,7 +8,7 @@
 - Làm hàng loạt, lấy video từ máy, từ link hoặc từ một kênh
 - Giọng đọc tiếng Việt miễn phí chạy ngay trên máy
 - Tách giọng gốc khỏi nhạc nền, thêm logo, watermark, đổi khung hình
-- Dùng thử đủ chức năng trong 48 giờ, tự động cập nhật khi có bản mới
+- Dùng thử đủ chức năng trong 48 giờ, có bản mới thì báo ngay, bấm một nút là cập nhật xong
 
 Chỉ dùng với video của bạn hoặc video bạn được phép sử dụng.
 
