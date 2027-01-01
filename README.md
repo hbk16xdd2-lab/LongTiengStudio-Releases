@@ -7,6 +7,7 @@
 - Tự tách lời, dịch sang tiếng Việt, lồng tiếng, chèn phụ đề và xuất video
 - Làm hàng loạt, lấy video từ máy, từ link hoặc từ một kênh
 - Giọng đọc tiếng Việt miễn phí chạy ngay trên máy
+- Thêm giọng BiVoice cho 13 thứ tiếng, tính theo ký tự, mua khi cần
 - Tách giọng gốc khỏi nhạc nền, thêm logo, watermark, đổi khung hình
 - Dùng thử đủ chức năng trong 48 giờ, có bản mới thì báo ngay, bấm một nút là cập nhật xong
 
